@@ -1,0 +1,2138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#14271c">
+
+<title>Evergreen | Premium Landscaping & Lawn Care</title>
+
+<meta name="description" content="Professional landscaping, lawn maintenance and outdoor living services. Discover the Evergreen difference.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   GLOBAL DESIGN
+========================= */
+
+:root {
+    --green: #183c29;
+    --dark: #10251a;
+    --light-green: #dce9d9;
+    --accent: #8dbb83;
+    --cream: #f7f7f2;
+    --white: #ffffff;
+    --text: #28372d;
+    --muted: #758078;
+    --border: #e7ebe5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', Arial, sans-serif;
+    color: var(--text);
+    background: white;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+.container {
+    width: 84%;
+    max-width: 1350px;
+    margin: auto;
+}
+
+.section-label {
+    color: #57875c;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.section-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(35px, 4vw, 49px);
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 570px;
+    margin-top: 17px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 25px;
+    border: 1px solid var(--green);
+    border-radius: 3px;
+    background: var(--green);
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.button:hover {
+    background: #2d6040;
+    border-color: #2d6040;
+    transform: translateY(-3px);
+}
+
+.button-outline {
+    background: transparent;
+    border-color: rgba(255,255,255,0.65);
+    color: white;
+}
+
+.button-outline:hover {
+    background: white;
+    color: var(--green);
+    border-color: white;
+}
+
+.arrow {
+    font-size: 17px;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.topbar {
+    height: 36px;
+    background: var(--dark);
+    color: #dce8dc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header {
+    height: 84px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #e9ede8;
+}
+
+.nav-inner {
+    width: 84%;
+    max-width: 1350px;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    text-decoration: none;
+    color: var(--green);
+}
+
+.logo-mark {
+    width: 38px;
+    height: 38px;
+    background: var(--green);
+    color: white;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-family: Georgia, serif;
+    font-size: 23px;
+}
+
+.logo-text {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo-text small {
+    display: block;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-top: 3px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 33px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #47544a;
+    font-size: 12px;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #699b70;
+}
+
+.nav-links .nav-cta {
+    background: var(--green);
+    color: white;
+    padding: 14px 20px;
+}
+
+.nav-links .nav-cta:hover {
+    background: #2d6040;
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: none;
+    font-size: 27px;
+    cursor: pointer;
+    color: var(--green);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 690px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background:
+        linear-gradient(90deg,
+        rgba(8,25,16,0.88),
+        rgba(8,25,16,0.35)),
+        url("https://images.unsplash.com/photo-1558904541-efa843a96f01?w=2000")
+        center 55% / cover;
+    color: white;
+}
+
+.hero-content {
+    width: 84%;
+    max-width: 1350px;
+    margin: auto;
+    padding: 100px 0;
+}
+
+.hero-tag {
+    color: #c4dfbd;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    max-width: 760px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(48px, 6.5vw, 82px);
+    font-weight: 500;
+    line-height: 1.07;
+}
+
+.hero h1 span {
+    color: #b5d5a9;
+}
+
+.hero-description {
+    color: #e0e8df;
+    max-width: 510px;
+    line-height: 1.9;
+    font-size: 15px;
+    margin-top: 27px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 35px;
+    left: 8%;
+    right: 8%;
+    display: flex;
+    justify-content: space-between;
+    color: #e0e8df;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* =========================
+   STATISTICS
+========================= */
+
+.stats {
+    background: var(--green);
+    color: white;
+    padding: 48px 8%;
+}
+
+.stats-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+}
+
+.stat {
+    padding: 10px 20px;
+    border-right: 1px solid #ffffff25;
+}
+
+.stat:last-child {
+    border-right: none;
+}
+
+.stat strong {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 36px;
+    color: #c1dcb7;
+}
+
+.stat span {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #d4e0d5;
+}
+
+/* =========================
+   INTRO
+========================= */
+
+.intro-section {
+    padding: 115px 0;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.intro-image {
+    position: relative;
+    height: 520px;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    padding: 22px 28px;
+    background: var(--green);
+    color: white;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.intro-copy p {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.intro-copy .button {
+    margin-top: 30px;
+}
+
+/* =========================
+   SERVICES
+========================= */
+
+.services {
+    padding: 105px 0;
+    background: var(--cream);
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 55px;
+}
+
+.service-card {
+    background: white;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px #10251a12;
+}
+
+.service-image {
+    height: 260px;
+    overflow: hidden;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s;
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.07);
+}
+
+.service-info {
+    padding: 29px;
+}
+
+.service-info small {
+    color: #62926a;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 10px;
+}
+
+.service-info h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.service-info p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.service-link {
+    display: inline-block;
+    margin-top: 22px;
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+/* =========================
+   SCROLL STORY
+========================= */
+
+.story-section {
+    background: var(--dark);
+    color: white;
+}
+
+.story-heading {
+    text-align: center;
+    padding: 100px 8% 65px;
+}
+
+.story-heading .section-heading {
+    color: white;
+}
+
+.story-heading p {
+    color: #bdcabe;
+    margin: 20px auto 0;
+    max-width: 500px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.story-scroll {
+    position: relative;
+}
+
+.story-stage {
+    height: 100vh;
+    min-height: 550px;
+    max-height: 900px;
+    position: sticky;
+    top: 84px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    isolation: isolate;
+}
+
+.story-background {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-size: cover;
+    background-position: center;
+    transition: opacity 0.7s ease;
+}
+
+.story-stage::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(8,22,14,0.85),
+        rgba(8,22,14,0.18)
+    );
+}
+
+.story-background.fade {
+    opacity: 0.1;
+}
+
+.story-card {
+    width: min(600px, 100%);
+    padding: 45px;
+    border: 1px solid #ffffff35;
+    background: rgba(15,35,23,0.62);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    transition: opacity 0.35s, transform 0.35s;
+}
+
+.story-card.fade {
+    opacity: 0;
+    transform: translateY(12px);
+}
+
+.story-card .number {
+    color: #b4d5a9;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 800;
+    margin-bottom: 23px;
+}
+
+.story-card h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(38px, 5vw, 57px);
+    line-height: 1.1;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.story-card p {
+    color: #e1e9e1;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.story-scene {
+    height: 100vh;
+    min-height: 550px;
+    max-height: 900px;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery {
+    padding: 110px 0;
+}
+
+.gallery-grid {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    grid-template-rows: 250px 250px;
+    gap: 15px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    position: relative;
+}
+
+.gallery-item:first-child {
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.07);
+}
+
+.gallery-item::after {
+    content: "EVERGREEN LANDSCAPING";
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    color: white;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 10px #000;
+}
+
+/* =========================
+   PROCESS
+========================= */
+
+.process {
+    background: var(--cream);
+    padding: 110px 0;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    margin-top: 55px;
+}
+
+.process-step {
+    border-top: 1px solid #cbd7ca;
+    padding-top: 25px;
+}
+
+.process-step span {
+    color: #63916a;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.process-step h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 25px;
+    margin: 20px 0 13px;
+}
+
+.process-step p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================
+   QUOTE FORM
+========================= */
+
+.quote {
+    padding: 115px 0;
+    background: #edf1e9;
+}
+
+.quote-box {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 60px;
+    box-shadow: 0 20px 70px #10251a0b;
+}
+
+.quote-box h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 43px;
+}
+
+.quote-box > p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 15px 0 35px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 23px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+.field label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #dce3da;
+    background: #fbfcfa;
+    border-radius: 2px;
+    font-size: 13px;
+    color: var(--text);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: 2px solid #8dbb83;
+    border-color: transparent;
+}
+
+.field textarea {
+    min-height: 125px;
+    resize: vertical;
+}
+
+.form-submit {
+    margin-top: 28px;
+}
+
+.form-message {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--green);
+    margin-top: 15px;
+}
+
+/* =========================
+   FAQ
+========================= */
+
+.faq {
+    padding: 110px 0;
+}
+
+.faq-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 90px;
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--border);
+}
+
+.faq-question {
+    width: 100%;
+    background: none;
+    border: 0;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 23px 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.faq-question span:last-child {
+    color: #63916a;
+    font-size: 20px;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 22px 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+.faq-item.open .faq-question span:last-child {
+    transform: rotate(45deg);
+}
+
+/* =========================
+   CONTACT BANNER
+========================= */
+
+.contact-banner {
+    padding: 90px 8%;
+    background:
+        linear-gradient(rgba(14,42,25,0.88), rgba(14,42,25,0.88)),
+        url("https://images.unsplash.com/photo-1600585154340-be6161a56c0?w=1600")
+        center / cover;
+    color: white;
+    text-align: center;
+}
+
+.contact-banner h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(35px, 4vw, 48px);
+}
+
+.contact-banner p {
+    color: #d5e1d6;
+    margin: 18px auto 0;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 65px 0 25px;
+    background: #10251a;
+    color: white;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 55px;
+}
+
+.footer-about p {
+    color: #b9c7bb;
+    font-size: 12px;
+    line-height: 1.9;
+    max-width: 300px;
+    margin-top: 20px;
+}
+
+.footer-column h4 {
+    color: #b5d5a9;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.footer-column a,
+.footer-column p {
+    display: block;
+    color: #c8d2c9;
+    text-decoration: none;
+    font-size: 12px;
+    margin-bottom: 14px;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid #ffffff20;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: #91a195;
+    font-size: 10px;
+}
+
+/* =========================
+   SCROLL REVEALS
+========================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 900px) {
+
+    .container,
+    .nav-inner {
+        width: 90%;
+    }
+
+    .nav-links {
+        gap: 17px;
+    }
+
+    .intro-grid {
+        gap: 45px;
+    }
+
+    .service-grid {
+        gap: 15px;
+    }
+
+    .gallery-grid {
+        grid-template-rows: 200px 200px;
+    }
+
+    .faq-layout {
+        gap: 40px;
+    }
+}
+
+@media(max-width: 700px) {
+
+    .topbar {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    header {
+        height: 75px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: white;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 25px 8%;
+        gap: 23px;
+        box-shadow: 0 15px 25px #00000010;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links .nav-cta {
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 620px;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        width: 88%;
+    }
+
+    .hero h1 {
+        font-size: 49px;
+    }
+
+    .hero-bottom {
+        font-size: 8px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .stat {
+        border-right: none;
+        border-bottom: 1px solid #ffffff25;
+        padding-bottom: 20px;
+    }
+
+    .stat:last-child {
+        border-bottom: none;
+    }
+
+    .intro-section,
+    .services,
+    .gallery,
+    .process,
+    .quote,
+    .faq {
+        padding: 75px 0;
+    }
+
+    .intro-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .intro-image {
+        height: 350px;
+    }
+
+    .image-caption {
+        right: 0;
+    }
+
+    .section-top {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-image {
+        height: 240px;
+    }
+
+    .story-heading {
+        padding: 75px 6% 45px;
+    }
+
+    .story-stage {
+        top: 75px;
+        height: calc(100vh - 75px);
+        min-height: 500px;
+        padding: 6%;
+    }
+
+    .story-card {
+        padding: 28px;
+    }
+
+    .story-card h3 {
+        font-size: 39px;
+    }
+
+    .story-scene {
+        min-height: 500px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 230px 180px 180px;
+    }
+
+    .gallery-item:first-child {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .quote-box {
+        padding: 30px 22px;
+    }
+
+    .quote-box h2 {
+        font-size: 35px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: auto;
+    }
+
+    .faq-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    PROFESSIONAL LANDSCAPING · QUALITY YOU CAN SEE
+</div>
+
+<!-- NAVIGATION -->
+
+<header>
+
+    <div class="nav-inner">
+
+        <a href="#home" class="logo">
+            <div class="logo-mark">E</div>
+            <div class="logo-text">
+                EVERGREEN
+                <small>LANDSCAPING</small>
+            </div>
+        </a>
+
+        <button class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation"
+        aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#showcase">Our Work</a>
+            <a href="#about">About</a>
+            <a href="#faq">FAQ</a>
+            <a href="#quote" class="nav-cta">GET A QUOTE ↗</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-tag">
+            ELEVATING OUTDOOR LIVING
+        </div>
+
+        <h1>
+            Your Outdoors.<br>
+            <span>Our Passion.</span>
+        </h1>
+
+        <p class="hero-description">
+            Thoughtful landscaping and professional lawn care
+            that bring out the best in your property.
+            Beautiful spaces begin with the right team.
+        </p>
+
+        <div class="hero-actions">
+
+            <a href="#quote" class="button">
+                REQUEST A QUOTE <span class="arrow">↗</span>
+            </a>
+
+            <a href="#services" class="button button-outline">
+                EXPLORE SERVICES
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>DESIGNED FOR YOUR OUTDOORS</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+    </div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+    <div class="stats-grid">
+
+        <div class="stat">
+            <strong>01</strong>
+            <span>Personalized Service</span>
+        </div>
+
+        <div class="stat">
+            <strong>100%</strong>
+            <span>Attention to Detail</span>
+        </div>
+
+        <div class="stat">
+            <strong>365</strong>
+            <span>Days of Possibilities</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT INTRO -->
+
+<section class="intro-section" id="about">
+
+    <div class="container intro-grid">
+
+        <div class="intro-image reveal">
+
+            <img
+            src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200"
+            alt="Beautiful professionally maintained garden">
+
+            <div class="image-caption">
+                INSPIRED BY NATURE.
+            </div>
+
+        </div>
+
+        <div class="intro-copy reveal">
+
+            <div class="section-label">
+                THE EVERGREEN DIFFERENCE
+            </div>
+
+            <h2 class="section-heading">
+                More Than Just a Beautiful Lawn.
+            </h2>
+
+            <p>
+                Your outdoor space is an extension of your home.
+                It deserves thoughtful planning, consistent care,
+                and attention to the smallest details.
+            </p>
+
+            <p>
+                At Evergreen, our goal is to make outdoor
+                spaces feel welcoming, polished, and enjoyable
+                throughout the year.
+            </p>
+
+            <a href="#quote" class="button">
+                LET'S TALK ABOUT YOUR PROPERTY ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+    <div class="container">
+
+        <div class="section-top reveal">
+
+            <div>
+                <div class="section-label">WHAT WE DO</div>
+                <h2 class="section-heading">
+                    Services Designed<br>Around Your Property.
+                </h2>
+            </div>
+
+            <p class="section-description">
+                From routine lawn care to complete outdoor
+                transformations, explore what we can do for you.
+            </p>
+
+        </div>
+
+        <div class="service-grid">
+
+            <article class="service-card reveal">
+
+                <div class="service-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1558904541-efa843a96f01?w=900"
+                    alt="Green lawn maintenance">
+                </div>
+
+                <div class="service-info">
+                    <small>01 / MAINTENANCE</small>
+                    <h3>Lawn Care</h3>
+                    <p>
+                        Keep your lawn looking its best with
+                        dependable mowing, trimming, and
+                        regular property care.
+                    </p>
+                    <a href="#quote" class="service-link">
+                        REQUEST THIS SERVICE ↗
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="service-card reveal">
+
+                <div class="service-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=900"
+                    alt="Garden landscaping and planting">
+                </div>
+
+                <div class="service-info">
+                    <small>02 / DESIGN</small>
+                    <h3>Landscaping</h3>
+                    <p>
+                        Bring your outdoor vision to life with
+                        planting, garden improvements, and
+                        carefully planned designs.
+                    </p>
+                    <a href="#quote" class="service-link">
+                        REQUEST THIS SERVICE ↗
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="service-card reveal">
+
+                <div class="service-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1600585154340-be6161a56c0?w=900"
+                    alt="Beautiful outdoor property">
+                </div>
+
+                <div class="service-info">
+                    <small>03 / PROPERTY CARE</small>
+                    <h3>Yard Cleanup</h3>
+                    <p>
+                        Refresh your property with seasonal
+                        cleanup, garden maintenance, and
+                        outdoor improvements.
+                    </p>
+                    <a href="#quote" class="service-link">
+                        REQUEST THIS SERVICE ↗
+                    </a>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SCROLLING IMAGE STORY -->
+
+<section class="story-section" id="showcase">
+
+    <div class="story-heading reveal">
+
+        <div class="section-label">
+            THE POSSIBILITIES
+        </div>
+
+        <h2 class="section-heading">
+            A Better View Starts Outside.
+        </h2>
+
+        <p>
+            Every property has potential.
+            Discover what thoughtful outdoor care can create.
+        </p>
+
+    </div>
+
+    <div class="story-scroll">
+
+        <div class="story-stage">
+
+            <div class="story-background" id="story-background"></div>
+
+            <div class="story-card" id="story-card">
+
+                <div class="number" id="story-number">
+                    01 / LAWN CARE
+                </div>
+
+                <h3 id="story-title">
+                    A Lawn Worth Coming Home To.
+                </h3>
+
+                <p id="story-description">
+                    A well-maintained lawn creates the perfect
+                    first impression and makes your outdoor
+                    space feel complete.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="story-scene"
+        data-image="https://images.unsplash.com/photo-1558904541-efa843a96f01?w=1800"
+        data-number="01 / LAWN CARE"
+        data-title="A Lawn Worth Coming Home To."
+        data-description="A well-maintained lawn creates the perfect first impression and makes your outdoor space feel complete.">
+        </div>
+
+        <div class="story-scene"
+        data-image="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1800"
+        data-number="02 / LANDSCAPE DESIGN"
+        data-title="Bring Your Landscape to Life."
+        data-description="Thoughtful planting, beautiful garden spaces, and carefully planned details can completely change the feel of your property.">
+        </div>
+
+        <div class="story-scene"
+        data-image="https://images.unsplash.com/photo-1600585154340-be6161a56c0?w=1800"
+        data-number="03 / OUTDOOR LIVING"
+        data-title="Make Room for the Outdoors."
+        data-description="Create an outdoor environment that feels inviting, comfortable, and connected to the rest of your home.">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECT GALLERY -->
+
+<section class="gallery">
+
+    <div class="container">
+
+        <div class="section-label reveal">
+            VISUAL INSPIRATION
+        </div>
+
+        <h2 class="section-heading reveal">
+            The Beauty Is in the Details.
+        </h2>
+
+        <p class="section-description reveal">
+            A collection of outdoor spaces and landscaping
+            inspiration that captures the Evergreen aesthetic.
+        </p>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item reveal">
+                <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56c0?w=1000"
+                alt="Modern landscaped residential property">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800"
+                alt="Garden planting">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                src="https://images.unsplash.com/photo-1558904541-efa843a96f01?w=800"
+                alt="Maintained lawn">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"
+                alt="Outdoor residential space">
+            </div>
+
+            <div class="gallery-item reveal">
+                <img
+                src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800"
+                alt="Modern home and outdoor environment">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROCESS -->
+
+<section class="process">
+
+    <div class="container">
+
+        <div class="section-label reveal">
+            HOW IT WORKS
+        </div>
+
+        <h2 class="section-heading reveal">
+            Simple From Start to Finish.
+        </h2>
+
+        <div class="process-grid">
+
+            <div class="process-step reveal">
+                <span>01 / CONNECT</span>
+                <h3>Tell Us About Your Property.</h3>
+                <p>
+                    Send us a quote request and tell us
+                    about your outdoor space and what
+                    you would like to accomplish.
+                </p>
+            </div>
+
+            <div class="process-step reveal">
+                <span>02 / PLAN</span>
+                <h3>Discuss Your Project.</h3>
+                <p>
+                    We review your needs and discuss
+                    the services and approach that
+                    make sense for your property.
+                </p>
+            </div>
+
+            <div class="process-step reveal">
+                <span>03 / TRANSFORM</span>
+                <h3>Bring Your Vision to Life.</h3>
+                <p>
+                    Once the details are agreed upon,
+                    it's time to get to work and
+                    improve your outdoor space.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- QUOTE FORM -->
+
+<section class="quote" id="quote">
+
+    <div class="container">
+
+        <div class="quote-box reveal">
+
+            <div class="section-label">
+                LET'S GET STARTED
+            </div>
+
+            <h2>Request Your Quote.</h2>
+
+            <p>
+                Give us a few details about your property
+                and project. We'll use this information
+                to prepare your request.
+            </p>
+
+            <form id="quote-form">
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label for="name">FULL NAME *</label>
+                        <input id="name" name="name"
+                        placeholder="Your name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">EMAIL ADDRESS *</label>
+                        <input id="email" name="email"
+                        type="email" placeholder="you@example.com"
+                        required>
+                    </div>
+
+                    <div class="field">
+                        <label for="phone">PHONE NUMBER</label>
+                        <input id="phone" name="phone"
+                        type="tel" placeholder="Your phone number">
+                    </div>
+
+                    <div class="field">
+                        <label for="location">PROPERTY ZIP CODE</label>
+                        <input id="location" name="location"
+                        placeholder="ZIP code">
+                    </div>
+
+                    <div class="field">
+                        <label for="service">SERVICE NEEDED *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Choose a service</option>
+                            <option>Lawn Maintenance</option>
+                            <option>Landscape Design</option>
+                            <option>Yard Cleanup</option>
+                            <option>Other / Multiple Services</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="yard">APPROXIMATE YARD SIZE *</label>
+                        <select id="yard" name="yard" required>
+                            <option value="">Choose yard size</option>
+                            <option>Small - Under 1/4 acre</option>
+                            <option>Medium - 1/4 to 1/2 acre</option>
+                            <option>Large - 1/2 to 1 acre</option>
+                            <option>Extra Large - Over 1 acre</option>
+                            <option>Not sure</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="frequency">SERVICE FREQUENCY</label>
+                        <select id="frequency" name="frequency">
+                            <option value="">Select frequency</option>
+                            <option>One-time service</option>
+                            <option>Weekly</option>
+                            <option>Every two weeks</option>
+                            <option>Monthly</option>
+                            <option>Not sure yet</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="contact-method">PREFERRED CONTACT</label>
+                        <select id="contact-method" name="contact-method">
+                            <option>Email</option>
+                            <option>Phone</option>
+                            <option>Either</option>
+                        </select>
+                    </div>
+
+                    <div class="field full">
+                        <label for="details">TELL US ABOUT YOUR PROJECT</label>
+                        <textarea id="details" name="details"
+                        placeholder="What would you like done? Tell us about your property, goals, or any questions you have."></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="button form-submit">
+                    PREPARE MY QUOTE REQUEST ↗
+                </button>
+
+                <p class="form-message" id="form-message"
+                role="status" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="faq" id="faq">
+
+    <div class="container faq-layout">
+
+        <div class="reveal">
+
+            <div class="section-label">
+                GOOD TO KNOW
+            </div>
+
+            <h2 class="section-heading">
+                Frequently Asked Questions.
+            </h2>
+
+            <p class="section-description">
+                A few answers to help you get started.
+                Have another question? Include it in your
+                quote request.
+            </p>
+
+            <a href="#quote" class="button">
+                ASK US A QUESTION ↗
+            </a>
+
+        </div>
+
+        <div class="reveal">
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    What services do you offer?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    Our example service categories include lawn
+                    maintenance, landscaping, and yard cleanup.
+                    Actual availability depends on the business.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    How do I request an estimate?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    Complete the quote request form with your
+                    contact information, yard size, and project
+                    details. The business can then review your
+                    request and follow up.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Do you offer recurring maintenance?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    The quote form lets you request weekly,
+                    biweekly, monthly, or one-time service.
+                    Availability should be confirmed by the business.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    How is pricing determined?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    Pricing can depend on property size,
+                    service type, project complexity, and
+                    how frequently the work is needed.
+                    An actual quote should be provided by the company.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Do I need to know my exact yard size?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    No. You can select "Not sure" in the
+                    yard-size section and explain your property
+                    in the project details.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FINAL CALL TO ACTION -->
+
+<section class="contact-banner">
+
+    <div class="section-label" style="color:#b5d5a9;">
+        YOUR OUTDOOR SPACE STARTS HERE
+    </div>
+
+    <h2>Let's Create Something Beautiful.</h2>
+
+    <p>
+        Tell us what you're envisioning.
+        Let's take the first step toward a better outdoor space.
+    </p>
+
+    <a href="#quote" class="button"
+    style="margin-top:30px;">
+        REQUEST YOUR QUOTE ↗
+    </a>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+
+                <a href="#home" class="logo">
+                    <div class="logo-mark">E</div>
+                    <div class="logo-text" style="color:white;">
+                        EVERGREEN
+                        <small>LANDSCAPING</small>
+                    </div>
+                </a>
+
+                <p>
+                    Thoughtful landscaping and outdoor
+                    maintenance designed to bring out
+                    the best in your property.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>EXPLORE</h4>
+
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Our Services</a>
+                <a href="#showcase">Our Work</a>
+                <a href="#faq">FAQs</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>GET STARTED</h4>
+
+                <a href="#quote">Request a Quote</a>
+                <a href="#services">Explore Services</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>© 2026 EVERGREEN LANDSCAPING. ALL RIGHTS RESERVED.</span>
+
+            <span>DESIGNED WITH CARE.</span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script>
+
+/* =========================
+   MOBILE NAVIGATION
+========================= */
+
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+menuToggle.addEventListener("click", () => {
+
+    const isOpen = navLinks.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+
+    });
+
+});
+
+
+/* =========================
+   SCROLL PHOTO STORY
+========================= */
+
+const storyScenes = document.querySelectorAll(".story-scene");
+
+const storyBackground =
+    document.getElementById("story-background");
+
+const storyCard =
+    document.getElementById("story-card");
+
+const storyNumber =
+    document.getElementById("story-number");
+
+const storyTitle =
+    document.getElementById("story-title");
+
+const storyDescription =
+    document.getElementById("story-description");
+
+const storyData = [
+    {
+        image: "https://images.unsplash.com/photo-1558904541-efa843a96f01?w=1800",
+        number: "01 / LAWN CARE",
+        title: "A Lawn Worth Coming Home To.",
+        description: "A well-maintained lawn creates the perfect first impression and makes your outdoor space feel complete."
+    },
+
+    ...Array.from(storyScenes).map(scene => ({
+        image: scene.dataset.image,
+        number: scene.dataset.number,
+        title: scene.dataset.title,
+        description: scene.dataset.description
+    }))
+];
+
+let activeStory = 0;
+let storyBusy = false;
+
+storyBackground.style.backgroundImage =
+    `url("${storyData[0].image}")`;
+
+function updateStory(index) {
+
+    if (index === activeStory || storyBusy) return;
+
+    storyBusy = true;
+
+    const data = storyData[index];
+
+    storyBackground.classList.add("fade");
+    storyCard.classList.add("fade");
+
+    setTimeout(() => {
+
+        storyBackground.style.backgroundImage =
+            `url("${data.image}")`;
+
+        storyNumber.textContent = data.number;
+        storyTitle.textContent = data.title;
+        storyDescription.textContent = data.description;
+
+        activeStory = index;
+
+        storyCard.classList.remove("fade");
+
+        setTimeout(() => {
+
+            storyBackground.classList.remove("fade");
+            storyBusy = false;
+
+        }, 100);
+
+    }, 400);
+
+}
+
+const storyObserver = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            const index =
+                Array.from(storyScenes).indexOf(entry.target) + 1;
+
+            updateStory(index);
+
+        }
+
+    });
+
+}, {
+    threshold: 0.5
+});
+
+storyScenes.forEach(scene => {
+    storyObserver.observe(scene);
+});
+
+
+/* =========================
+   SCROLL REVEAL ANIMATIONS
+========================= */
+
+const revealElements = document.querySelectorAll(".reveal");
+
+const revealObserver = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("visible");
+
+            revealObserver.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+revealElements.forEach(element => {
+    revealObserver.observe(element);
+});
+
+
+/* =========================
+   FAQ ACCORDION
+========================= */
+
+document.querySelectorAll(".faq-question").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const item = button.parentElement;
+
+        item.classList.toggle("open");
+
+        const expanded = item.classList.contains("open");
+
+        button.setAttribute("aria-expanded", expanded);
+
+    });
+
+});
+
+
+/* =========================
+   QUOTE REQUEST
+========================= */
+
+document.getElementById("quote-form")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const formData = new FormData(this);
+
+    const name = formData.get("name");
+    const email = formData.get("email");
+    const phone = formData.get("phone");
+    const location = formData.get("location");
+    const service = formData.get("service");
+    const yard = formData.get("yard");
+    const frequency = formData.get("frequency");
+    const contactMethod = formData.get("contact-method");
+    const details = formData.get("details");
+
+    const subject = encodeURIComponent(
+        "Evergreen - New Quote Request"
+    );
+
+    const body = encodeURIComponent(
+        "NEW QUOTE REQUEST\n\n" +
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n" +
+        "Phone: " + phone + "\n" +
+        "ZIP Code: " + location + "\n\n" +
+        "Service: " + service + "\n" +
+        "Yard Size: " + yard + "\n" +
+        "Frequency: " + frequency + "\n" +
+        "Preferred Contact: " + contactMethod + "\n\n" +
+        "Project Details:\n" + details
+    );
+
+    document.getElementById("form-message").textContent =
+        "Preparing your email application. Please review the request before sending.";
+
+    window.location.href =
+        "mailto:example@email.com?subject=" +
+        subject + "&body=" + body;
+
+});
+
+</script>
+
+</body>
+</html>
